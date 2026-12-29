@@ -2,10 +2,31 @@
 
 This repo is public, so do not put your phone number, email or home address here.
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Name: Muhammad Bilal
+- City: Lahore, Pakistan (looking for remote work)
+- Skills: 
+- Python
+- Machine Learning
+- Deep Learning
+- Data Science
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
+- Computer Vision
+- Agentic AI
+- Git and GitHub
+
+## Projects
+- House Price Prediction App
+- Running Gait Analysis
+- Machine Learning Projects
+- Computer Vision Projects
+
+## Job Preferences
+- AI/ML Intern
+- Machine Learning Intern
+- Python Developer Intern
+- Junior Data Scientist
+- Agentic AI Intern
 - Languages: Urdu, English
